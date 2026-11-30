@@ -8,7 +8,8 @@ Reference for every tool the AMP MCP server (`https://actions.jam7.com/mcp`) off
 - **Sign-in:** OAuth 2.0 with PKCE. Clients register themselves with dynamic client registration, so no client ID or secret has to be issued. Discovery starts from the server's protected-resource metadata.
 - **Who can connect:** a user of an AMP workspace on a paid plan. Each connection acts as that one user, in the one workspace they choose, with their current AMP role. Access is checked on every call, and disconnecting stops it straight away.
 - **Read-only by default:** sign-in grants only the three read permissions (`brain.read`, `amp.card.read`, `amp.skill.read`). Every write permission is a separate opt-in on the consent screen. A Viewer in AMP gets read tools only, whatever they tick.
-- **Confirmation:** every write tool first returns a preview of the change and acts only when the call confirms it. An assistant should show that preview to the user and wait for their agreement.
+- **Confirmation:** the six card tools (`create_card`, `nudge_card`, `comment_on_card`, `edit_card`, `decide_card_review`, `move_card`) first return a preview of the change and act only when the call confirms it. An assistant should show that preview to the user and wait for their agreement.
+- **No preview:** `ask_agent` and `cancel_agent_reply` act as soon as they are called. `ask_agent` starts a paid agent turn straight away, so an assistant should send only a request the user actually made, and hosts should rely on their own approval prompt for both.
 
 ## Classes
 
@@ -54,12 +55,12 @@ AMP takes no payments, moves no money and deletes nothing: there is no delete to
 
 ## Sensitive write tools
 
-| Tool                 | Permission       | Side effects                                                                                                                                              | Why sensitive                                                         |
-| -------------------- | ---------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------- |
-| `ask_agent`          | `amp.agent.chat` | Starts a real AMP agent turn as the user. The agent can research the public web and, for a marketing deliverable, create images that people review in AMP | Uses the workspace's agent allowance                                  |
-| `cancel_agent_reply` | `amp.agent.chat` | Stops in-progress agent work for one reply. Completed work and card progress are kept                                                                     | The stopped turn cannot be resumed                                    |
-| `decide_card_review` | `amp.card.write` | Approves or requests changes on a review routed to the user. Approving can move the card on and wake the next agent                                       | The decision settles the review and cannot be undone by the same tool |
-| `move_card`          | `amp.card.write` | Moves a card to another stage under the board's rules. The new stage's agent can start work                                                               | Changes the live board; version-checked, so a stale move is refused   |
+| Tool                 | Permission       | Side effects                                                                                                                                                                                            | Why sensitive                                                         |
+| -------------------- | ---------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------- |
+| `ask_agent`          | `amp.agent.chat` | Starts a real AMP agent turn as the user as soon as it is called, with no preview step. The agent can research the public web and, for a marketing deliverable, create images that people review in AMP | Uses the workspace's agent allowance                                  |
+| `cancel_agent_reply` | `amp.agent.chat` | Stops in-progress agent work for one reply as soon as it is called, with no preview step. Completed work and card progress are kept                                                                     | The stopped turn cannot be resumed                                    |
+| `decide_card_review` | `amp.card.write` | Approves or requests changes on a review routed to the user. Approving can move the card on and wake the next agent                                                                                     | The decision settles the review and cannot be undone by the same tool |
+| `move_card`          | `amp.card.write` | Moves a card to another stage under the board's rules. The new stage's agent can start work                                                                                                             | Changes the live board; version-checked, so a stale move is refused   |
 
 ## Status, errors and limits
 
