@@ -5,6 +5,7 @@ AMP is Jam 7's Agentic Marketing Platform®. Marketing teams use it to keep thei
 This repository is the official AMP plugin for Claude. It connects Claude to your AMP workspace through AMP's remote MCP server, and adds skills that teach Claude how to use AMP well.
 
 - Connector URL: `https://actions.jam7.com/mcp`
+- Tool reference: [TOOLS.md](./TOOLS.md)
 - Plugin name: `amp-by-jam7`
 - Marketplace name: `jam7`
 
