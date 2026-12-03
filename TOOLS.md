@@ -67,7 +67,7 @@ AMP takes no payments, moves no money and deletes nothing: there is no delete to
 - Long agent work does not block the call. `ask_agent` returns a reply handle, and `get_agent_reply` collects the answer when it is ready.
 - Errors come back as tool results with a plain-language message and a stable error class, so the assistant can explain what happened or repair its request. Refusals that need the user, such as a missing permission, name the permission to grant.
 - A missing or expired sign-in returns HTTP 401 with the protected-resource metadata, so the host can sign in again. A missing permission returns 403 naming the permission needed.
-- Requests are limited per connection per hour by the workspace's plan: Team 600, Scale 1,800, Enterprise uncapped. Over the limit returns HTTP 429 with `Retry-After`.
+- Requests are limited per connection per hour by the workspace's plan: Solo 120, Team 600, Scale 1,800, Enterprise uncapped. Over the limit returns HTTP 429 with `Retry-After`.
 
 ## Support
 

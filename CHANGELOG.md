@@ -2,6 +2,12 @@
 
 All notable changes to this plugin are listed here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions follow [Semantic Versioning](https://semver.org/).
 
+## [1.0.8] - 2026-12-03
+
+### Fixed
+
+- `TOOLS.md` now lists the Solo plan's limit of 120 requests per connection per hour alongside Team, Scale and Enterprise.
+
 ## [1.0.7] - 2026-12-03
 
 ### Changed
