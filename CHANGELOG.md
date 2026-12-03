@@ -2,6 +2,12 @@
 
 All notable changes to this plugin are listed here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions follow [Semantic Versioning](https://semver.org/).
 
+## [1.0.7] - 2026-12-03
+
+### Changed
+
+- The listing icon at `.claude-plugin/icon.png` is now a 1024 × 1024 PNG rendered from the official Jam 7 brand vector. The plugin directory needs a square icon of 512 to 2048 px, and the earlier 165 px image was too small to show.
+
 ## [1.0.6] - 2026-12-03
 
 ### Changed
