@@ -2,6 +2,12 @@
 
 All notable changes to this plugin are listed here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions follow [Semantic Versioning](https://semver.org/).
 
+## [1.0.6] - 2026-12-03
+
+### Changed
+
+- The listing icon moved from `assets/logo.png` to `.claude-plugin/icon.png`, where the plugin directory expects it, and `icon` in `plugin.json` points there. The image is unchanged.
+
 ## [1.0.5] - 2026-12-03
 
 ### Changed
