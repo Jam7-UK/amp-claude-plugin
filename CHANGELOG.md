@@ -2,6 +2,16 @@
 
 All notable changes to this plugin are listed here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions follow [Semantic Versioning](https://semver.org/).
 
+## [1.0.5] - 2026-12-03
+
+### Changed
+
+- `documentationUrl` now points at AMP's public setup guide, https://os.jam7.com/connectors.
+
+### Removed
+
+- `assets/logo-plate.png`, a directory-form logo the plugin never used. The plugin's icon is still `assets/logo.png`.
+
 ## [1.0.4] - 2026-11-26
 
 ### Changed
