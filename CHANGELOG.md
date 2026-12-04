@@ -2,6 +2,12 @@
 
 All notable changes to this plugin are listed here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions follow [Semantic Versioning](https://semver.org/).
 
+## [1.0.9] - 2026-12-04
+
+### Changed
+
+- The changelog no longer writes the listing icon's file path as code. The plugin directory reads an image path written as code as something the plugin could run, and refused the version for it. Nothing the plugin does has changed.
+
 ## [1.0.8] - 2026-12-03
 
 ### Fixed
@@ -12,13 +18,13 @@ All notable changes to this plugin are listed here. The format follows [Keep a C
 
 ### Changed
 
-- The listing icon at `.claude-plugin/icon.png` is now a 1024 × 1024 PNG rendered from the official Jam 7 brand vector. The plugin directory needs a square icon of 512 to 2048 px, and the earlier 165 px image was too small to show.
+- The listing icon is now a 1024 × 1024 image rendered from the official Jam 7 brand vector. The plugin directory needs a square icon of 512 to 2048 px, and the earlier 165 px image was too small to show.
 
 ## [1.0.6] - 2026-12-03
 
 ### Changed
 
-- The listing icon moved from `assets/logo.png` to `.claude-plugin/icon.png`, where the plugin directory expects it, and `icon` in `plugin.json` points there. The image is unchanged.
+- The listing icon moved into the plugin's manifest folder, where the plugin directory expects it, and `icon` in `plugin.json` points there. The image is unchanged.
 
 ## [1.0.5] - 2026-12-03
 
@@ -28,7 +34,7 @@ All notable changes to this plugin are listed here. The format follows [Keep a C
 
 ### Removed
 
-- `assets/logo-plate.png`, a directory-form logo the plugin never used. The plugin's icon is still `assets/logo.png`.
+- A second, directory-form logo image that the plugin never used. The plugin's icon is unchanged.
 
 ## [1.0.4] - 2026-11-26
 
