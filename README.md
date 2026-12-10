@@ -1,7 +1,5 @@
 # Agentic Marketing Platform® by Jam 7 for Claude
 
-![Agentic Marketing Platform® by Jam 7: your Shared Marketing Brain and Specialist Growth Agents, in Claude](assets/banner.png)
-
 AMP, Jam 7's Agentic Marketing Platform®, is a Growth Operating System. It holds your brand, positioning, personas and proof in one Shared Marketing Brain. Specialist Growth Agents work from it, with your team reviewing what they produce. Every brief, decision and result goes back into the Brain, so each campaign starts where the last one finished.
 
 This plugin brings AMP into Claude. Ask what your Brain says about an audience and get answers with their sources. See what is moving on your boards. Brief new work, review drafts and talk to your AMP agents without leaving the conversation.
