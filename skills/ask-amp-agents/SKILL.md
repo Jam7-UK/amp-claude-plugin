@@ -8,7 +8,7 @@ description: Talk to the user's AMP marketing agents from Claude, for example to
 1. Call `list_agents` to see which AMP agents the user can talk to and what each does. Pick the agent that matches the request, or ask the user if several fit.
 2. Call `ask_agent` with the `message`, the `agent` name and, if the request is about one card, its `cardId`. Pass a new `requestId` so a network retry does not start a duplicate paid turn. To continue an earlier conversation, pass its `conversationId` instead of starting a new one.
 3. If the reply is not ready, `ask_agent` returns a `replyHandle`. Call `get_agent_reply` with it, respecting the returned poll interval, until the status is completed, failed, cancelled or incomplete.
-4. Relay the agent's reply faithfully and say which agent answered. If the reply says the agent is waiting for the user's decision in AMP, tell the user and share the AMP link; do not answer the decision on their behalf.
+4. Relay the agent's reply faithfully and say which agent answered. If the reply says the agent is waiting for the user's decision in AMP, tell the user where to find the card in AMP; do not answer the decision on their behalf.
 
 Recovery and control:
 

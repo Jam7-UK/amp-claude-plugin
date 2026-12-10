@@ -4,10 +4,8 @@ AMP is Jam 7's Agentic Marketing Platform®. Marketing teams use it to keep thei
 
 This repository is the official AMP plugin for Claude. It connects Claude to your AMP workspace through AMP's remote MCP server, and adds skills that teach Claude how to use AMP well.
 
-- Connector URL: https://actions.jam7.com/mcp
+- Connector: https://actions.jam7.com/mcp
 - Tool reference: [TOOLS.md](./TOOLS.md)
-- Plugin name: `amp-by-jam7`
-- Marketplace name: `jam7`
 
 ## Before you start
 
@@ -78,9 +76,8 @@ The plugin runs no local code or scripts. Claude talks only to AMP's connector a
 ## Support and security
 
 - Support: compliance@jam7.com or https://jam7.com/contact
-- Security issues: email compliance@jam7.com. See [SECURITY.md](SECURITY.md) for what to include
-- Changes: see [CHANGELOG.md](CHANGELOG.md)
+- Security issues: email compliance@jam7.com privately, not as a public GitHub issue. Include what you found, the steps to reproduce it and the impact you expect. We aim to acknowledge reports within three working days. Please do not test against other customers' data, run denial-of-service tests or use social engineering. Only the latest release is supported.
 
 ## Licence
 
-Proprietary, copyright Jam 7 Limited. All rights reserved. You may use this plugin, unmodified, to connect Claude to AMP; any other copying, modification, redistribution or commercial use needs Jam 7's written permission. See [LICENSE](LICENSE). The licence grants no rights to the AMP service, which is governed by the Terms of Use.
+Proprietary, copyright Jam 7 Limited. All rights reserved. You may use this plugin, unmodified, to connect Claude to AMP; any other copying, modification, redistribution or commercial use needs Jam 7's written permission. The licence grants no rights to the AMP service, which is governed by the Terms of Use.

@@ -4,7 +4,7 @@ Reference for every tool the AMP MCP server offers to an AI assistant. It covers
 
 ## Connecting
 
-- **Transport:** MCP over streamable HTTP. The README gives the connector's address.
+- **Transport:** MCP streamable transport.
 - **Sign-in:** OAuth 2.0 with PKCE. Clients register themselves with dynamic client registration, so nothing has to be issued in advance. Discovery starts from the server's protected-resource metadata.
 - **Who can connect:** a user of an AMP workspace on a paid plan. Each connection acts as that one user, in the one workspace they choose, with their current AMP role. Access is checked on every call, and disconnecting stops it straight away.
 - **Read-only by default:** sign-in grants only the three read permissions (`brain.read`, `amp.card.read`, `amp.skill.read`). Every write permission is a separate opt-in on the consent screen. A Viewer in AMP gets read tools only, whatever they tick.
@@ -66,9 +66,6 @@ AMP takes no payments, moves no money and deletes nothing: there is no delete to
 
 - Long agent work does not block the call. `ask_agent` returns a reply handle, and `get_agent_reply` collects the answer when it is ready.
 - Errors come back as tool results with a plain-language message and a stable error class, so the assistant can explain what happened or repair its request. Refusals that need the user, such as a missing permission, name the permission to grant.
-- A missing or expired sign-in returns HTTP 401 with the protected-resource metadata, so the host can sign in again. A missing permission returns 403 naming the permission needed.
-- Requests are limited per connection per hour by the workspace's plan: Solo 120, Team 600, Scale 1,800, Enterprise uncapped. Over the limit returns HTTP 429 with `Retry-After`.
+- A missing or expired sign-in returns a 401 error with the protected-resource metadata, so the host can sign in again. A missing permission returns 403 naming the permission needed.
+- Requests are limited per connection per hour by the workspace's plan: Solo 120, Team 600, Scale 1,800, Enterprise uncapped. Over the limit returns a 429 error that says when to retry.
 
-## Support
-
-Support, security, privacy and terms contacts are in the README.

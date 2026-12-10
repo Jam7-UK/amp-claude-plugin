@@ -13,6 +13,6 @@ description: Report what is moving on AMP boards, find a card, and read its late
 How to answer:
 
 - Lead with what needs attention: reviews waiting on the user, then cards that are paused or need attention, then work in progress.
-- Use the card number and title users see in AMP, and include the AMP link when one is returned.
+- Use the card number and title users see in AMP, and say where to find the card in AMP.
 - Quote deliverable text faithfully. If content is truncated or missing, say so rather than guessing.
 - These tools are read-only. To change a card, use the create-card or review-and-update-cards workflow.

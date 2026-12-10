@@ -9,7 +9,7 @@ description: Brief new marketing work into AMP by creating a governed card, such
 2. Immediately before creating, call `get_card_create_options` (optionally with a `boardSlug`). It returns the live boards, stages, card types, parent rules, writable custom fields and the `catalogueRevision`.
 3. Build the request from that catalogue only: `boardSlug`, `cardTypeKey`, `title`, and where useful `summary`, `description` (the brief), `priority`, `tags`, a confirmed `dueAt` deadline, `customFields` using the opaque choice values returned (show users the choice titles), and parent fields if the card type requires them. Choose a new `idempotencyKey` for this request and pass the `catalogueRevision`.
 4. Call `create_card` without a `confirmationToken`. This changes nothing and returns a preview. Show the preview to the user in plain words.
-5. Only after the user clearly agrees, call `create_card` again with the same arguments plus the returned `confirmationToken`. Report the new card number and link.
+5. Only after the user clearly agrees, call `create_card` again with the same arguments plus the returned `confirmationToken`. Report the new card number and title.
 
 Rules:
 
