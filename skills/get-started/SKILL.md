@@ -1,6 +1,6 @@
 ---
 name: get-started
-description: Set up and check the Agentic Marketing Platform® by Jam 7 (AMP) connection. Use right after installing the plugin, or when the user asks which AMP workspace, account or permissions Claude is using.
+description: Set up and check the Agentic Marketing Platform® by Jam 7 (AMP) connection. Use right after connecting AMP, or when the user asks which AMP workspace, account or permissions Claude is using.
 ---
 
 # Get started with AMP
@@ -18,4 +18,4 @@ Rules:
 
 - The workspace and user always come from the connection. Never ask for, or pass, a workspace or user id.
 - Viewers get read-only tools. If a write tool is refused, explain that the user's AMP role or the permissions chosen at sign-in do not allow it; they can reconnect and grant the extra permission, or ask a workspace admin.
-- Never show tokens or connection secrets.
+- Never show sign-in details.

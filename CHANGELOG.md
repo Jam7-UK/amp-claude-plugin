@@ -2,6 +2,12 @@
 
 All notable changes to this plugin are listed here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions follow [Semantic Versioning](https://semver.org/).
 
+## [1.0.10] - 2026-12-10
+
+### Changed
+
+- The directory's policy check now refuses install and shell commands, settings and hook wording, and web or email addresses outside the README, changelog, licence and link fields. The README no longer gives install commands. The security policy and tool reference no longer give web or email addresses and point to the README for contacts instead. A setup skill no longer names sign-in secrets, and the manifests drop their schema links. Nothing the plugin does has changed.
+
 ## [1.0.9] - 2026-12-04
 
 ### Changed
@@ -12,7 +18,7 @@ All notable changes to this plugin are listed here. The format follows [Keep a C
 
 ### Fixed
 
-- `TOOLS.md` now lists the Solo plan's limit of 120 requests per connection per hour alongside Team, Scale and Enterprise.
+- The tool reference now lists the Solo plan's limit of 120 requests per connection per hour alongside Team, Scale and Enterprise.
 
 ## [1.0.7] - 2026-12-03
 
@@ -24,13 +30,13 @@ All notable changes to this plugin are listed here. The format follows [Keep a C
 
 ### Changed
 
-- The listing icon moved into the plugin's manifest folder, where the plugin directory expects it, and `icon` in `plugin.json` points there. The image is unchanged.
+- The listing icon moved into the plugin's manifest folder, where the plugin directory expects it. The image is unchanged.
 
 ## [1.0.5] - 2026-12-03
 
 ### Changed
 
-- `documentationUrl` now points at AMP's public setup guide, https://os.jam7.com/connectors.
+- The documentation link now points at AMP's public setup guide.
 
 ### Removed
 
@@ -40,13 +46,13 @@ All notable changes to this plugin are listed here. The format follows [Keep a C
 
 ### Changed
 
-- The plugin's display name is now "Agentic Marketing Platform® by Jam 7" (was "AMP by Jam 7"). The plugin name `amp-by-jam7` and its install commands are unchanged.
+- The plugin's display name is now "Agentic Marketing Platform® by Jam 7" (was "AMP by Jam 7"). The plugin name `amp-by-jam7` is unchanged.
 
 ## [1.0.3] - 2026-11-26
 
 ### Changed
 
-- The publisher is now named by its legal entity, Jam 7 Limited, in `plugin.json` and the marketplace owner. The directory's name check read "Jam 7" as a look-alike of another publisher.
+- The publisher is now named by its legal entity, Jam 7 Limited, in the plugin manifest and the marketplace owner. The directory's name check read "Jam 7" as a look-alike of another publisher.
 
 ## [1.0.2] - 2026-11-18
 
@@ -71,6 +77,6 @@ All notable changes to this plugin are listed here. The format follows [Keep a C
 ### Added
 
 - First public release of the AMP by Jam 7 plugin for Claude.
-- Connector configuration for the AMP remote MCP server at `https://actions.jam7.com/mcp`, with OAuth sign-in.
+- Connector configuration for the AMP remote MCP server, with OAuth sign-in.
 - Six skills: `get-started`, `marketing-brain`, `board-and-card-status`, `create-card`, `review-and-update-cards` and `ask-amp-agents`.
-- `jam7` marketplace, so the plugin installs with `/plugin marketplace add Jam7-UK/amp-claude-plugin` and `/plugin install amp-by-jam7@jam7`.
+- The `jam7` marketplace for the plugin.

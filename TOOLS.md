@@ -1,11 +1,11 @@
 # AMP MCP tool reference
 
-Reference for every tool the AMP MCP server (`https://actions.jam7.com/mcp`) offers to an AI assistant. It covers each tool's class, the permission it needs and its side effects, for directory reviewers and for workspace admins deciding what to allow.
+Reference for every tool the AMP MCP server offers to an AI assistant. It covers each tool's class, the permission it needs and its side effects, for directory reviewers and for workspace admins deciding what to allow.
 
 ## Connecting
 
-- **Endpoint:** `https://actions.jam7.com/mcp` (MCP over streamable HTTP).
-- **Sign-in:** OAuth 2.0 with PKCE. Clients register themselves with dynamic client registration, so no client ID or secret has to be issued. Discovery starts from the server's protected-resource metadata.
+- **Transport:** MCP over streamable HTTP. The README gives the connector's address.
+- **Sign-in:** OAuth 2.0 with PKCE. Clients register themselves with dynamic client registration, so nothing has to be issued in advance. Discovery starts from the server's protected-resource metadata.
 - **Who can connect:** a user of an AMP workspace on a paid plan. Each connection acts as that one user, in the one workspace they choose, with their current AMP role. Access is checked on every call, and disconnecting stops it straight away.
 - **Read-only by default:** sign-in grants only the three read permissions (`brain.read`, `amp.card.read`, `amp.skill.read`). Every write permission is a separate opt-in on the consent screen. A Viewer in AMP gets read tools only, whatever they tick.
 - **Confirmation:** the six card tools (`create_card`, `nudge_card`, `comment_on_card`, `edit_card`, `decide_card_review`, `move_card`) first return a preview of the change and act only when the call confirms it. An assistant should show that preview to the user and wait for their agreement.
@@ -71,7 +71,4 @@ AMP takes no payments, moves no money and deletes nothing: there is no delete to
 
 ## Support
 
-- Setup guide: <https://os.jam7.com/connectors>
-- Support: <https://jam7.com/contact>
-- Security: see [SECURITY.md](./SECURITY.md)
-- Privacy: <https://os.jam7.com/privacy> · Terms: <https://os.jam7.com/terms>
+Support, security, privacy and terms contacts are in the README.

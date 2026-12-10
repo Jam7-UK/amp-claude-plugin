@@ -4,7 +4,7 @@ AMP is Jam 7's Agentic Marketing Platform®. Marketing teams use it to keep thei
 
 This repository is the official AMP plugin for Claude. It connects Claude to your AMP workspace through AMP's remote MCP server, and adds skills that teach Claude how to use AMP well.
 
-- Connector URL: `https://actions.jam7.com/mcp`
+- Connector URL: https://actions.jam7.com/mcp
 - Tool reference: [TOOLS.md](./TOOLS.md)
 - Plugin name: `amp-by-jam7`
 - Marketplace name: `jam7`
@@ -13,30 +13,13 @@ This repository is the official AMP plugin for Claude. It connects Claude to you
 
 You need an AMP workspace from Jam 7 on a paid plan, and an AMP user account in that workspace. Viewers get read-only tools. Creating or changing work needs a Member or Admin role, and you choose whether to allow it when you sign in.
 
-## Install
+## Connect
 
-### Claude Code
-
-```text
-/plugin marketplace add Jam7-UK/amp-claude-plugin
-/plugin install amp-by-jam7@jam7
-```
-
-Then run `/mcp`, choose `amp`, and sign in. From a terminal, the same steps are `claude plugin marketplace add Jam7-UK/amp-claude-plugin` and `claude plugin install amp-by-jam7@jam7`.
-
-If you want only the connector without the skills: `claude mcp add --transport http amp https://actions.jam7.com/mcp`.
-
-### Claude (claude.ai, desktop and mobile)
-
-1. Open **Settings → Connectors** and choose **Add custom connector**. (Once AMP is listed in the Claude directory you can connect it from there instead.)
-2. Enter the name `Agentic Marketing Platform® by Jam 7` and the URL `https://actions.jam7.com/mcp`.
-3. Choose **Connect** and sign in.
-
-On Team and Enterprise plans, an owner may need to add the connector for the organisation first.
+Add AMP from the Claude directory, then sign in with your AMP account. On Team and Enterprise plans, an owner may need to add the connector for the organisation first.
 
 ## Signing in
 
-AMP uses OAuth 2.0 with PKCE. Claude opens Jam 7's sign-in page at `os.jam7.com`, where you sign in with your AMP account, pick one workspace and approve the permissions Claude may use. Claude never sees your password. Claude then acts as you, with your AMP role, and only in that workspace. You can disconnect at any time from Claude's connector settings or from **AMP Settings → Connected apps**, and access stops straight away.
+AMP uses OAuth 2.0 with PKCE. Claude opens Jam 7's sign-in page, where you sign in with your AMP account, pick one workspace and approve the permissions Claude may use. Claude then acts as you, with your AMP role, and only in that workspace. You can disconnect at any time from Claude or from AMP's connected apps page, and access stops straight away.
 
 ## What Claude can do
 
@@ -60,7 +43,7 @@ Every write tool is marked destructive, so Claude asks before it runs. AMP also 
 - ✏️ **Decide a card review**: approve, or request changes.
 - ✏️ **Move a card** to another stage, under the board's rules.
 - ✏️ **Nudge** whoever has claimed a card.
-- ✏️ **Ask an AMP agent**: starts a real agent run as you. Agents can research the public web.
+- ✏️ **Ask an AMP agent**: sends your request to an AMP marketing agent in your workspace. Agents can research the public web.
 - ✏️ **Stop an AMP reply** that is still running.
 
 ### Images
@@ -87,7 +70,7 @@ AMP is not a standalone image generator. As part of a marketing deliverable, suc
 
 ## What is sent and stored
 
-The plugin runs no local code, hooks or scripts. Claude talks only to `https://actions.jam7.com/mcp` and to Jam 7's sign-in pages at `https://os.jam7.com`. Each tool call sends AMP what you asked for, such as a search query, a card brief or a message to an agent. AMP returns Marketing Brain excerpts, card details and deliverables, agent replies, and your AMP name, email and workspace name. AMP never receives your Claude conversation or memory, and keeps an audit record of each tool call.
+The plugin runs no local code or scripts. Claude talks only to AMP's connector at https://actions.jam7.com/mcp and to Jam 7's sign-in pages at https://os.jam7.com. Each tool call sends AMP what you asked for, such as a search query, a card brief or a message to an agent. AMP returns Marketing Brain excerpts, card details and deliverables, agent replies, and your AMP name, email and workspace name. AMP never receives your Claude conversation or memory, and keeps an audit record of each tool call.
 
 - Privacy Notice: https://os.jam7.com/privacy
 - Terms of Use: https://os.jam7.com/terms
@@ -95,9 +78,9 @@ The plugin runs no local code, hooks or scripts. Claude talks only to `https://a
 ## Support and security
 
 - Support: compliance@jam7.com or https://jam7.com/contact
-- Security issues: see [SECURITY.md](SECURITY.md)
+- Security issues: email compliance@jam7.com. See [SECURITY.md](SECURITY.md) for what to include
 - Changes: see [CHANGELOG.md](CHANGELOG.md)
 
 ## Licence
 
-Proprietary, copyright Jam 7 Limited. All rights reserved. You may install and use this plugin, unmodified, to connect Claude to AMP; any other copying, modification, redistribution or commercial use needs Jam 7's written permission. See [LICENSE](LICENSE). The licence grants no rights to the AMP service, which is governed by the Terms of Use.
+Proprietary, copyright Jam 7 Limited. All rights reserved. You may use this plugin, unmodified, to connect Claude to AMP; any other copying, modification, redistribution or commercial use needs Jam 7's written permission. See [LICENSE](LICENSE). The licence grants no rights to the AMP service, which is governed by the Terms of Use.
