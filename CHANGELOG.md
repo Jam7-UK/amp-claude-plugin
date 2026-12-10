@@ -2,6 +2,12 @@
 
 All notable changes to this plugin are listed here, newest first. Versions follow semantic versioning.
 
+## [1.0.12] - 2026-12-10
+
+### Changed
+
+- Wording only, for the directory's policy check: the tool reference names each permission by its consent-screen short name, because the dotted permission names read as web addresses. The main guide lists each short name with its permission. Nothing the plugin does has changed.
+
 ## [1.0.11] - 2026-12-10
 
 ### Changed

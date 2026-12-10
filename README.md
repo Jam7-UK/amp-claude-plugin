@@ -48,6 +48,21 @@ Every write tool is marked destructive, so Claude asks before it runs. AMP also 
 
 AMP is not a standalone image generator. As part of a marketing deliverable, such as a blog post or social post, an AMP agent can create featured and supporting images for that deliverable. These are design assets attached to the card, and people in your workspace review and approve them in AMP before they are used. AMP does not generate video or audio.
 
+### Permission names
+
+Sign-in asks for these permissions. TOOLS.md uses the short names.
+
+| Short name | Permission | Consent screen wording |
+| --- | --- | --- |
+| Brain search | `brain.read` | Search this workspace's Marketing Brain |
+| Card read | `amp.card.read` | Read board cards, artefacts, and saved xEO health checks |
+| Skill guides | `amp.skill.read` | Read board skill guides and published portable MCP guides |
+| Card create | `amp.card.create` | Create board cards |
+| Card nudge | `amp.card.nudge` | Nudge an in-flight card's claimant |
+| Agent chat | `amp.agent.chat` | Talk to your AMP agents as you, within your usual usage limits |
+| Card changes | `amp.card.write` | Comment on, decide reviews for and move cards, confirming each change first |
+| Card editing | `amp.card.edit` | Edit card titles, briefs, deadlines and supported fields, confirming each change first |
+
 ## Skills
 
 | Skill | Use it to |
