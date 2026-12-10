@@ -12,6 +12,7 @@ AMP is Jam 7's Agentic Marketing Platform®. This plugin connects Claude to one 
 3. Explain what they can do next, based only on the capabilities returned:
    - Reading: search the Marketing Brain, see board status, open cards and their deliverables.
    - Creating and changing work (only if the scopes allow it): create cards, comment, edit, decide reviews, move cards, nudge work and talk to AMP agents.
+   - Updating the Marketing Brain (workspace admins who granted that permission): change a Brain document or add a new one as text, always after a preview.
 4. Offer two or three starter requests, such as "What does our Marketing Brain say about our brand voice?" or "What is moving on our boards this week?"
 
 Rules:

@@ -2,6 +2,12 @@
 
 All notable changes to this plugin are listed here, newest first. Versions follow semantic versioning.
 
+## [1.0.15] - 2026-12-10
+
+### Added
+
+- Workspace admins who grant the Brain updates permission can change a Marketing Brain document or add a new one as text from Claude, always after a preview and confirmation. The marketing-brain skill covers the flow, including converting a file to text first when Claude can read it. The tool reference also catches up with the xEO site audit tools. The new tools appear once production serves them; existing connections keep working and simply do not offer them until then.
+
 ## [1.0.14] - 2026-12-10
 
 ### Changed
