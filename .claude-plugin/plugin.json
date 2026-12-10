@@ -1,8 +1,8 @@
 {
   "name": "amp-by-jam7",
   "displayName": "Agentic Marketing Platform® by Jam 7",
-  "version": "1.0.12",
-  "description": "Use your AMP (Jam 7's Agentic Marketing Platform®) workspace from Claude: search your approved Marketing Brain, follow board and card work, ask AMP marketing agents, and create, review or move cards with preview and confirmation.",
+  "version": "1.0.13",
+  "description": "AMP, Jam 7's Agentic Marketing Platform®, in Claude. Get cited answers from your Shared Marketing Brain, follow your boards, and brief, review and steer your Specialist Growth Agents, with every change confirmed first.",
   "author": {
     "name": "Jam 7 Limited",
     "url": "https://www.jam7.com"

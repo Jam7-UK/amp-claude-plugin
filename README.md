@@ -1,8 +1,12 @@
 # Agentic Marketing Platform® by Jam 7 for Claude
 
-AMP is Jam 7's Agentic Marketing Platform®. Marketing teams use it to keep their approved brand knowledge in one Marketing Brain, run work as cards on boards, and hand tasks to AMP marketing agents under human review.
+![Agentic Marketing Platform® by Jam 7: your Shared Marketing Brain and Specialist Growth Agents, in Claude](assets/banner.png)
 
-This repository is the official AMP plugin for Claude. It connects Claude to your AMP workspace through AMP's remote MCP server, and adds skills that teach Claude how to use AMP well.
+AMP, Jam 7's Agentic Marketing Platform®, is a Growth Operating System. It holds your brand, positioning, personas and proof in one Shared Marketing Brain. Specialist Growth Agents work from it, with your team reviewing what they produce. Every brief, decision and result goes back into the Brain, so each campaign starts where the last one finished.
+
+This plugin brings AMP into Claude. Ask what your Brain says about an audience and get answers with their sources. See what is moving on your boards. Brief new work, review drafts and talk to your AMP agents without leaving the conversation.
+
+AMP will not fix a strategy you have not written. It turns an approved one into consistent, on-brand output, week after week.
 
 - Connector: https://actions.jam7.com/mcp
 - Tool reference: [TOOLS.md](./TOOLS.md)
