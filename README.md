@@ -56,18 +56,18 @@ AMP is not a standalone image generator. As part of a marketing deliverable, suc
 
 Sign-in asks for these permissions. TOOLS.md uses the short names.
 
-| Short name | Permission | Consent screen wording |
-| --- | --- | --- |
-| Brain search | `brain.read` | Search this workspace's Marketing Brain |
-| Brain updates | `brain.write` | Update and upload Marketing Brain documents, confirming each change first |
-| Card read | `amp.card.read` | Read board cards, artefacts, and saved xEO health checks |
-| Skill guides | `amp.skill.read` | Read board skill guides and published portable MCP guides |
-| Card create | `amp.card.create` | Create board cards |
-| Card nudge | `amp.card.nudge` | Nudge an in-flight card's claimant |
-| Agent chat | `amp.agent.chat` | Talk to your AMP agents as you, within your usual usage limits |
-| Card changes | `amp.card.write` | Comment on, decide reviews for and move cards, confirming each change first |
-| Card editing | `amp.card.edit` | Edit card titles, briefs, deadlines and supported fields, confirming each change first |
-| xEO site audits | `amp.xeo.audit` | Start confirmed xEO site audits within your usual usage limits |
+| Short name | Consent screen wording |
+| --- | --- |
+| Brain search | Search this workspace's Marketing Brain |
+| Brain updates | Update and upload Marketing Brain documents, confirming each change first |
+| Card read | Read board cards, artefacts, and saved xEO health checks |
+| Skill guides | Read board skill guides and published portable MCP guides |
+| Card create | Create board cards |
+| Card nudge | Nudge an in-flight card's claimant |
+| Agent chat | Talk to your AMP agents as you, within your usual usage limits |
+| Card changes | Comment on, decide reviews for and move cards, confirming each change first |
+| Card editing | Edit card titles, briefs, deadlines and supported fields, confirming each change first |
+| xEO site audits | Start confirmed xEO site audits within your usual usage limits |
 
 ## Skills
 
