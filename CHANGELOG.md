@@ -2,6 +2,12 @@
 
 All notable changes to this plugin are listed here, newest first. Versions follow semantic versioning.
 
+## [1.0.13] - 2026-12-10
+
+### Changed
+
+- The listing now opens with a Jam 7 brand banner made from the official Jam 7 wordmark, and the main guide and short description follow Jam 7's brand messaging. Nothing the plugin does has changed.
+
 ## [1.0.12] - 2026-12-10
 
 ### Changed
