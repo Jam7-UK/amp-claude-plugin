@@ -2,6 +2,12 @@
 
 All notable changes to this plugin are listed here, newest first. Versions follow semantic versioning.
 
+## [1.0.16] - 2026-12-10
+
+### Changed
+
+- The main guide's permissions table lists each permission by its short name and consent-screen wording only, for the directory's policy check. The short descriptions now say card and Brain changes are confirmed first, because agent chats start without a preview. Nothing the plugin does has changed.
+
 ## [1.0.15] - 2026-12-10
 
 ### Added
