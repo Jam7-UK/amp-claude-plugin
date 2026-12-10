@@ -45,6 +45,8 @@ Every write tool is marked destructive, so Claude asks before it runs. AMP also 
 - ✏️ **Nudge** whoever has claimed a card.
 - ✏️ **Ask an AMP agent**: sends your request to an AMP marketing agent in your workspace. Agents can research the public web.
 - ✏️ **Stop an AMP reply** that is still running.
+- ✏️ **Update a Brain document** or **upload a new one as text** (workspace admins who granted the Brain updates permission): Claude converts a file you give it to text first when it can read the file, shows a preview, and the version you confirm becomes available to your agents.
+- ✏️ **Score a site for xEO**: starts a new paid site audit only after you confirm; saved audits and health checks are reads.
 
 ### Images
 
@@ -57,6 +59,7 @@ Sign-in asks for these permissions. TOOLS.md uses the short names.
 | Short name | Permission | Consent screen wording |
 | --- | --- | --- |
 | Brain search | `brain.read` | Search this workspace's Marketing Brain |
+| Brain updates | `brain.write` | Update and upload Marketing Brain documents, confirming each change first |
 | Card read | `amp.card.read` | Read board cards, artefacts, and saved xEO health checks |
 | Skill guides | `amp.skill.read` | Read board skill guides and published portable MCP guides |
 | Card create | `amp.card.create` | Create board cards |
@@ -64,13 +67,14 @@ Sign-in asks for these permissions. TOOLS.md uses the short names.
 | Agent chat | `amp.agent.chat` | Talk to your AMP agents as you, within your usual usage limits |
 | Card changes | `amp.card.write` | Comment on, decide reviews for and move cards, confirming each change first |
 | Card editing | `amp.card.edit` | Edit card titles, briefs, deadlines and supported fields, confirming each change first |
+| xEO site audits | `amp.xeo.audit` | Start confirmed xEO site audits within your usual usage limits |
 
 ## Skills
 
 | Skill | Use it to |
 | --- | --- |
 | `get-started` | Check which workspace, role and permissions are connected |
-| `marketing-brain` | Answer brand and audience questions from the approved Marketing Brain, with sources |
+| `marketing-brain` | Answer brand and audience questions from the approved Marketing Brain, with sources, and update or upload Brain documents as a workspace admin |
 | `board-and-card-status` | Get board status, find a card and read its latest deliverable |
 | `create-card` | Brief new work into AMP as a card |
 | `review-and-update-cards` | Approve or request changes, move, comment on, edit or nudge cards |

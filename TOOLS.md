@@ -8,7 +8,7 @@ Reference for every tool the AMP MCP server offers to an AI assistant. It covers
 - **Sign-in:** OAuth with PKCE. Clients register themselves with dynamic client registration, so nothing has to be issued in advance. Discovery starts from the server's protected-resource metadata.
 - **Who can connect:** a user of an AMP workspace on a paid plan. Each connection acts as that one user, in the one workspace they choose, with their current AMP role. Access is checked on every call, and disconnecting stops it straight away.
 - **Read-only by default:** sign-in grants only the three read permissions (Brain search, Card read and Skill guides). Every write permission is a separate opt-in on the consent screen. A Viewer in AMP gets read tools only, whatever they tick.
-- **Confirmation:** the six card tools (`create_card`, `nudge_card`, `comment_on_card`, `edit_card`, `decide_card_review`, `move_card`) first return a preview of the change and act only when the call confirms it. An assistant should show that preview to the user and wait for their agreement.
+- **Confirmation:** the six card tools (`create_card`, `nudge_card`, `comment_on_card`, `edit_card`, `decide_card_review`, `move_card`), the two Brain update tools and a new site audit first return a preview of the change and act only when the call confirms it. An assistant should show that preview to the user and wait for their agreement.
 - **No preview:** `ask_agent` and `cancel_agent_reply` act as soon as they are called. `ask_agent` starts a paid agent turn straight away, so an assistant should send only a request the user actually made, and hosts should rely on their own approval prompt for both.
 
 ## Classes
@@ -30,6 +30,8 @@ AMP takes no payments, moves no money and deletes nothing: there is no delete to
 | `get_card`                 | Card read         | Reads one card's details and deliverable summaries                                                                  |
 | `read_card_artifact`       | Card read         | Reads the bounded, customer-visible content of one card's deliverable                                               |
 | `get_board_status`         | Card read         | Summarises boards, active cards by stage and reviews waiting on the user                                            |
+| `get_xeo_site_audit`       | Card read         | Reads a saved xEO site audit; starts no new audit                                                                 |
+| `get_xeo_health_check`     | Card read         | Reads the saved xEO health check from an audit; changes nothing                                                     |
 | `get_card_review`          | Card read         | Reads the work awaiting review and its evidence                                                                     |
 | `list_skill_guides`        | Skill guides      | Lists the AMP skills available on the workspace's boards                                                            |
 | `get_skill_guide`          | Skill guides      | Summarises one AMP skill and names the card type that runs it                                                       |
@@ -61,6 +63,9 @@ AMP takes no payments, moves no money and deletes nothing: there is no delete to
 | `cancel_agent_reply` | Agent chat       | Stops in-progress agent work for one reply as soon as it is called, with no preview step. Completed work and card progress are kept                                                                     | The stopped turn cannot be resumed                                    |
 | `decide_card_review` | Card changes     | Approves or requests changes on a review routed to the user. Approving can move the card on and wake the next agent                                                                                     | The decision settles the review and cannot be undone by the same tool |
 | `move_card`          | Card changes     | Moves a card to another stage under the board's rules. The new stage's agent can start work                                                                                                             | Changes the live board; version-checked, so a stale move is refused   |
+| `score_xeo_site`       | xEO site audits  | Starts a new paid xEO site audit only after a preview and confirmation; reading a saved or running audit needs neither. The audit reads public web pages and answer engines                                  | Spends workspace usage on a new audit                                 |
+| `update_brain_document` | Brain updates    | Workspace admins only. Replaces one Marketing Brain document after a preview and confirmation, and approves that exact version for agents. Approving the Buzz Monitoring register can resume waiting agent work | Sets the facts agents treat as approved; not undone by the same tool  |
+| `upload_brain_document` | Brain updates    | Workspace admins only. Adds one new Brain document as text after a preview and confirmation, approved for agents as above. The assistant converts a file it can read to text first; no file bytes reach AMP    | Sets the facts agents treat as approved; not undone by the same tool  |
 
 ## Status, errors and limits
 
