@@ -24,7 +24,7 @@ AMP takes no payments, moves no money and deletes nothing: there is no delete to
 | Tool                       | Permission        | What it does                                                                                                        |
 | -------------------------- | ----------------- | ------------------------------------------------------------------------------------------------------------------- |
 | `search_marketing_brain`   | Brain search      | Searches approved Marketing Brain documents in the workspace and returns cited passages                             |
-| `read_brain_document`      | Brain search      | Reads one approved Brain document, bounded in length                                                                |
+| `read_brain_document`      | Brain search      | Reads approved Brain documents or sections in pages                                                                |
 | `search_training_corpus`   | Brain search      | Searches Jam 7's anonymised marketing methodology corpus and returns citations; reads no other customer's data      |
 | `search_cards`             | Card read         | Lists cards the user can read                                                                                       |
 | `get_card`                 | Card read         | Reads one card's details and deliverable summaries                                                                  |
@@ -69,6 +69,8 @@ AMP takes no payments, moves no money and deletes nothing: there is no delete to
 
 ## Status, errors and limits
 
+- For `read_brain_document`, `offset` pages through matching documents. To continue one document, pass its `exactDocumentKey` as `documentKey`, its `version` as `expectedVersion` and its `nextBodyOffset` as `bodyOffset`. Keep the same section if reading a section.
+- Before `update_brain_document`, read the entire document without a section filter. Use the exact key and `expectedVersion` for the replacement. If the version changes, start over with the latest text and show a fresh preview. If the server cannot return the full text, leave the document unchanged.
 - Long agent work does not block the call. `ask_agent` returns a reply handle, and `get_agent_reply` collects the answer when it is ready.
 - Errors come back as tool results with a plain-language message and a stable error class, so the assistant can explain what happened or repair its request. Refusals that need the user, such as a missing permission, name the permission to grant.
 - A missing or expired sign-in returns a 401 error with the protected-resource metadata, so the host can sign in again. A missing permission returns 403 naming the permission needed.

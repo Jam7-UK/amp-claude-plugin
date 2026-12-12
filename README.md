@@ -45,7 +45,7 @@ Every write tool is marked destructive, so Claude asks before it runs. AMP also 
 - ✏️ **Nudge** whoever has claimed a card.
 - ✏️ **Ask an AMP agent**: sends your request to an AMP marketing agent in your workspace. Agents can research the public web.
 - ✏️ **Stop an AMP reply** that is still running.
-- ✏️ **Update a Brain document** or **upload a new one as text** (workspace admins who granted the Brain updates permission): Claude converts a file you give it to text first when it can read the file, shows a preview, and the version you confirm becomes available to your agents.
+- ✏️ **Update a Brain document** or **upload a new one as text** (workspace admins who granted the Brain updates permission): Claude reads the whole document before proposing an edit. For uploads, Claude converts your file to text when it can. You preview the change and confirm which version your agents can use.
 - ✏️ **Score a site for xEO**: starts a new paid site audit only after you confirm; saved audits and health checks are reads.
 
 ### Images
