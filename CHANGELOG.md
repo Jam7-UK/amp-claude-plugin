@@ -2,6 +2,12 @@
 
 All notable changes to this plugin are listed here, newest first. Versions follow semantic versioning.
 
+## [1.0.17] - 2026-12-12
+
+### Fixed
+
+- Claude now follows the pages of one Brain document before proposing an edit. If the version changes, Claude starts the read again so the edit preserves the latest text.
+
 ## [1.0.16] - 2026-12-10
 
 ### Changed
