@@ -2,6 +2,12 @@
 
 All notable changes to this plugin are listed here, newest first. Versions follow semantic versioning.
 
+## [1.0.20] - 2026-12-14
+
+### Changed
+
+- Updated the `marketing-brain` skill and tool reference for section-level Marketing Brain patching (`update_brain_document` with `section` and `expectedVersion`, optional `title`), unified diff previews before confirmation, and explicit stop-and-wait confirmation guidance (including checking connector tool permissions if a client approval prompt does not appear).
+
 ## [1.0.19] - 2026-12-14
 
 ### Changed
