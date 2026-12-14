@@ -2,6 +2,13 @@
 
 All notable changes to this plugin are listed here, newest first. Versions follow semantic versioning.
 
+## [1.0.18] - 2026-12-14
+
+### Changed
+
+- Added `get_xeo_site_report` to the tool reference (34 tools total).
+- Updated the `marketing-brain` skill and tool reference to document `nextDocumentKey` / `previousDocumentKey` navigation alongside `nextBodyOffset` and `expectedVersion` when reading long Brain documents.
+
 ## [1.0.17] - 2026-12-12
 
 ### Fixed

@@ -32,6 +32,7 @@ AMP takes no payments, moves no money and deletes nothing: there is no delete to
 | `get_board_status`         | Card read         | Summarises boards, active cards by stage and reviews waiting on the user                                            |
 | `get_xeo_site_audit`       | Card read         | Reads a saved xEO site audit; starts no new audit                                                                 |
 | `get_xeo_health_check`     | Card read         | Reads the saved xEO health check from an audit; changes nothing                                                     |
+| `get_xeo_site_report`      | Card read         | Reads the written strategy and designed site report for a completed xEO audit, optionally in parts; starts no new audit |
 | `get_card_review`          | Card read         | Reads the work awaiting review and its evidence                                                                     |
 | `list_skill_guides`        | Skill guides      | Lists the AMP skills available on the workspace's boards                                                            |
 | `get_skill_guide`          | Skill guides      | Summarises one AMP skill and names the card type that runs it                                                       |
@@ -69,7 +70,7 @@ AMP takes no payments, moves no money and deletes nothing: there is no delete to
 
 ## Status, errors and limits
 
-- For `read_brain_document`, `offset` pages through matching documents. To continue one document, pass its `exactDocumentKey` as `documentKey`, its `version` as `expectedVersion` and its `nextBodyOffset` as `bodyOffset`. Keep the same section if reading a section.
+- For `read_brain_document`, `offset` pages through matching documents. To continue one document, pass its `nextDocumentKey` (or `previousDocumentKey`) as `documentKey` without other paging arguments, or pass its `exactDocumentKey` as `documentKey`, its `version` as `expectedVersion` and its `nextBodyOffset` as `bodyOffset`. Keep the same section if reading a section.
 - Before `update_brain_document`, read the entire document without a section filter. Use the exact key and `expectedVersion` for the replacement. If the version changes, start over with the latest text and show a fresh preview. If the server cannot return the full text, leave the document unchanged.
 - Long agent work does not block the call. `ask_agent` returns a reply handle, and `get_agent_reply` collects the answer when it is ready.
 - Errors come back as tool results with a plain-language message and a stable error class, so the assistant can explain what happened or repair its request. Refusals that need the user, such as a missing permission, name the permission to grant.
