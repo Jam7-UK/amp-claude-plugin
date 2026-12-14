@@ -2,6 +2,12 @@
 
 All notable changes to this plugin are listed here, newest first. Versions follow semantic versioning.
 
+## [1.0.19] - 2026-12-14
+
+### Changed
+
+- Updated the `create-card`, `ask-amp-agents` and `marketing-brain` skills so requests asking AMP to write, draft or produce a deliverable prefer governed card creation when available, ask one concise question for genuinely missing required fields, and relay agent clarifications and created cards instead of writing deliverables outside AMP.
+
 ## [1.0.18] - 2026-12-14
 
 ### Changed
