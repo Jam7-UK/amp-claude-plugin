@@ -6,7 +6,7 @@ All notable changes to this plugin are listed here, newest first. Versions follo
 
 ### Added
 
-- Workspace admins who grant the Brain updates permission can now archive a Marketing Brain document (`archive_brain_document`) from Claude after an in-chat preview and single-use confirmation token, removing it from active agent search while keeping it restorable in AMP's Brain Library. Single-copy core documents and Notion-synced documents stay protected, and there is no permanent delete tool for Brain documents.
+- Workspace admins who grant the Brain updates permission can now archive a Marketing Brain document (`archive_brain_document`) from Claude after an in-chat preview and single-use confirmation token, removing it from active agent search (restorable in AMP's Brain Library when eligible; otherwise the preview explains the recovery path). Single-copy core documents and Notion-synced documents stay protected, and there is no permanent delete tool for Brain documents.
 - Workspace admins who grant the new Card deletion permission can now archive a board card reversibly (`archive_card`) or permanently delete one board card at a time (`delete_card`) after an in-chat preview and single-use confirmation token. Bulk card deletion is never supported.
 - Added `get_card_xeo_report`, `archive_card` and `delete_card` to the tool reference (38 tools total).
 
