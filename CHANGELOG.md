@@ -2,6 +2,16 @@
 
 All notable changes to this plugin are listed here, newest first. Versions follow semantic versioning.
 
+## [1.0.21] - 2026-12-15
+
+### Changed
+
+- Updated the main guide and tool reference to reflect section-level Marketing Brain patching, always-in-chat unified diff previews with single-use confirmation tokens, saved xEO site audit and methodology corpus reads, and the AMP updates permission wording.
+
+### Fixed
+
+- Removed a duplicated trailing note from the bottom of the change notes.
+
 ## [1.0.20] - 2026-12-14
 
 ### Changed
@@ -137,8 +147,6 @@ All notable changes to this plugin are listed here, newest first. Versions follo
 
 ### Added
 
-- First public release of the AMP by Jam 7 plugin for Claude: the AMP connector with OAuth sign-in, and six skills (`get-started`, `marketing-brain`, `board-and-card-status`, `create-card`, `review-and-update-cards` and `ask-amp-agents`).## 1.0.14
-
-- The brand banner is removed, because the directory accepts only images the plugin needs. The on-brand guide and short description from 1.0.13 stay. Nothing the plugin does has changed.
+- First public release of the AMP by Jam 7 plugin for Claude: the AMP connector with OAuth sign-in, and six skills (`get-started`, `marketing-brain`, `board-and-card-status`, `create-card`, `review-and-update-cards` and `ask-amp-agents`).
 
 

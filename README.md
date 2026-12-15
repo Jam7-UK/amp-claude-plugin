@@ -25,8 +25,9 @@ AMP uses OAuth 2.0 with PKCE. Claude opens Jam 7's sign-in page, where you sign 
 
 ### Read (no changes)
 
-- **Search the Marketing Brain** and **read a Brain document**: answers about your brand, audiences, positioning and messaging, with the sources named.
+- **Search the Marketing Brain**, **read a Brain document** and **search the marketing methodology corpus**: answers about your brand, audiences, positioning, messaging and methodology, with the sources named.
 - **Board status**, **search cards**, **find in-flight cards**, **get a card** and **read a card's deliverable**: see what is in progress, blocked, waiting for review or done.
+- **Saved xEO site audits, health checks and site reports**: read saved audit findings, written research strategy and site reports without starting a new paid audit.
 - **Find AMP references**: find cards and documents that mention something.
 - **Card creation options**, **card editing options** and **card review**: the boards, card types, fields and review evidence that writes need.
 - **Workspace context** and **connected profile**: which workspace and account are connected.
@@ -45,7 +46,7 @@ Every write tool is marked destructive, so Claude asks before it runs. AMP also 
 - ✏️ **Nudge** whoever has claimed a card.
 - ✏️ **Ask an AMP agent**: sends your request to an AMP marketing agent in your workspace. Agents can research the public web.
 - ✏️ **Stop an AMP reply** that is still running.
-- ✏️ **Update a Brain document** or **upload a new one as text** (workspace admins who granted the Brain updates permission): Claude reads the whole document before proposing an edit. For uploads, Claude converts your file to text when it can. You preview the change and confirm which version your agents can use.
+- ✏️ **Update a Brain document** or **upload a new one as text** (workspace admins who granted the Brain updates permission): Claude can patch a single Markdown section or read the whole document for a full replacement, showing a unified diff preview before you confirm. For uploads, Claude converts your file to text when it can. You preview the change in chat and confirm with a single-use token before that version becomes available to your agents.
 - ✏️ **Score a site for xEO**: starts a new paid site audit only after you confirm; saved audits and health checks are reads.
 
 ### Images
@@ -68,6 +69,7 @@ Sign-in asks for these permissions. TOOLS.md uses the short names.
 | Card changes | Comment on, decide reviews for and move cards, confirming each change first |
 | Card editing | Edit card titles, briefs, deadlines and supported fields, confirming each change first |
 | xEO site audits | Start confirmed xEO site audits within your usual usage limits |
+| AMP updates | Receive AMP updates you can read, with controls in MCP settings |
 
 ## Skills
 
