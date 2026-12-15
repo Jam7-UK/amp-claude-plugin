@@ -2,6 +2,17 @@
 
 All notable changes to this plugin are listed here, newest first. Versions follow semantic versioning.
 
+## [1.0.22] - 2026-12-15
+
+### Added
+
+- Workspace admins who grant the Brain updates permission can now archive a Marketing Brain document (`archive_brain_document`) from Claude after an in-chat preview and single-use confirmation token, removing it from active agent search while keeping it restorable in AMP's Brain Library. Single-copy core documents and Notion-synced documents stay protected, and there is no permanent delete tool.
+- Added `get_card_xeo_report` to the tool reference (36 tools total).
+
+### Changed
+
+- Updated the `marketing-brain` and `get-started` skills, main guide, and tool reference to cover confirmed workspace-admin Brain document archiving and the updated Brain updates permission wording.
+
 ## [1.0.21] - 2026-12-15
 
 ### Changed
