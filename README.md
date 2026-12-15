@@ -36,7 +36,7 @@ AMP uses OAuth 2.0 with PKCE. Claude opens Jam 7's sign-in page, where you sign 
 
 ### Write (each one asks you first)
 
-Every write tool is marked destructive, so Claude asks before it runs. AMP also shows a preview first and makes the change only after you confirm it. Members can create, read and update cards across all visible boards; viewers get read-only tools. Brain documents have no permanent delete—only reversible archive. For cards, workspace admins who granted the Card deletion permission can archive a card reversibly or permanently delete one card at a time after an in-chat preview and single-use confirmation token; bulk deletion is never supported.
+Every write tool is marked destructive, so Claude asks before it runs. AMP also shows a preview first and makes the change only after you confirm it. Members can create, read and update cards across all visible boards; viewers get read-only tools. Brain documents have no permanent delete—only archive (restorable in AMP's Brain Library when eligible). For cards, workspace admins who granted the Card deletion permission can archive a card reversibly or permanently delete one card at a time after an in-chat preview and single-use confirmation token; bulk deletion is never supported.
 
 - ✏️ **Create card**: brief new work into AMP as a card across any visible board.
 - ✏️ **Comment on a card**.
