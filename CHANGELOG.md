@@ -6,12 +6,14 @@ All notable changes to this plugin are listed here, newest first. Versions follo
 
 ### Added
 
-- Workspace admins who grant the Brain updates permission can now archive a Marketing Brain document (`archive_brain_document`) from Claude after an in-chat preview and single-use confirmation token, removing it from active agent search while keeping it restorable in AMP's Brain Library. Single-copy core documents and Notion-synced documents stay protected, and there is no permanent delete tool.
-- Added `get_card_xeo_report` to the tool reference (36 tools total).
+- Workspace admins who grant the Brain updates permission can now archive a Marketing Brain document (`archive_brain_document`) from Claude after an in-chat preview and single-use confirmation token, removing it from active agent search while keeping it restorable in AMP's Brain Library. Single-copy core documents and Notion-synced documents stay protected, and there is no permanent delete tool for Brain documents.
+- Workspace admins who grant the new Card deletion permission can now archive a board card reversibly (`archive_card`) or permanently delete one board card at a time (`delete_card`) after an in-chat preview and single-use confirmation token. Bulk card deletion is never supported.
+- Added `get_card_xeo_report`, `archive_card` and `delete_card` to the tool reference (38 tools total).
 
 ### Changed
 
-- Updated the `marketing-brain` and `get-started` skills, main guide, and tool reference to cover confirmed workspace-admin Brain document archiving and the updated Brain updates permission wording.
+- Card creation now spans all member-visible boards (Members can create, read and update cards across visible boards; Viewers remain read-only; workspace admins also gain confirmed single-card archive and deletion).
+- Updated the `marketing-brain`, `create-card`, `review-and-update-cards` and `get-started` skills, main guide, and tool reference to cover confirmed workspace-admin Brain document archiving, all-board card creation, confirmed workspace-admin card archiving and single-card deletion, and the Brain updates and Card deletion permissions.
 
 ## [1.0.21] - 2026-12-15
 
