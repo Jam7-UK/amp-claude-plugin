@@ -2,6 +2,12 @@
 
 All notable changes to this plugin are listed here, newest first. Versions follow semantic versioning.
 
+## [1.0.23] - 2026-12-17
+
+### Changed
+
+- Claude now works with the user on xEO site reports using AMP's measurement tools and confirmed paid audits. Pending agent replies return a conversation link when available and resume on request.
+
 ## [1.0.22] - 2026-12-15
 
 ### Added

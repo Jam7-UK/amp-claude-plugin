@@ -83,6 +83,7 @@ Sign-in asks for these permissions. TOOLS.md uses the short names.
 | `board-and-card-status` | Get board status, find a card and read its latest deliverable |
 | `create-card` | Brief new work into AMP as a card |
 | `review-and-update-cards` | Approve or request changes, move, comment on, edit, nudge, or (as a workspace admin) archive or permanently delete cards |
+| `xeo-site-report` | Choose buyer questions with Claude and read AMP site evidence and reports |
 | `ask-amp-agents` | Talk to your AMP marketing agents and collect their replies |
 
 ## Try it
