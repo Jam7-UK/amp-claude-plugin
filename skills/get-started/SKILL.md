@@ -10,7 +10,9 @@ AMP is Jam 7's Agentic Marketing Platform®. This plugin connects Claude to one 
 1. Call `get_workspace_context` to confirm the connected user, workspace, role and available capabilities (scopes). Tell the user in plain words which workspace and role are in effect.
 2. If the user wants their stable identity details, call `get_profile` (opaque id, email and workspace name). Use `get_workspace_context` for role and capabilities.
 3. Explain what they can do next, based only on the capabilities returned:
-   - Reading: search the Marketing Brain, see board status, open cards and their deliverables.
+   - Skills: use `run-amp-skill` to discover current guides with `list_skill_guides`. Explain which workflows can run here and which need an AMP board.
+   - Reading: search the Marketing Brain, see board status, open cards and their deliverables, and read saved xEO site reports when the report tools are available.
+   - Site audits (members and workspace admins with site audit access): work together on buyer questions and confirm the preview before a new paid audit.
    - Creating and changing work (members and workspace admins, if the permissions allow it): create cards across all visible boards, comment, edit, decide reviews, move cards, nudge work and talk to AMP agents.
    - Updating the Marketing Brain (workspace admins who granted that permission): update, upload or archive a Brain document, always after a preview.
    - Archiving or permanently deleting cards (workspace admins who granted the Card deletion permission): archive a card reversibly or permanently delete one card at a time, always after an in-chat preview and explicit confirmation.

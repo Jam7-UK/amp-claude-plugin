@@ -1,13 +1,15 @@
 ---
 name: ask-amp-agents
-description: Talk to the user's AMP marketing agents from Claude, for example to get headline ideas, brainstorm an angle or get an agent's view on a card, and collect or recover their replies. Use when the user wants an AMP agent, rather than Claude, to do the work.
+description: Ask a named AMP agent a question, brainstorm ideas or get feedback on a card from Claude. For website xEO reports use xeo-site-report.
 ---
 
 # Ask AMP agents
 
+For a skill or workflow request, use `run-amp-skill` before considering an agent handoff. For a website xEO report, follow `xeo-site-report` directly. Only involve an AMP agent if the user explicitly asks for that agent’s input.
+
 1. Call `list_agents` to see which AMP agents the user can talk to and what each does. Pick the agent that matches the request, or ask the user if several fit.
 2. Call `ask_agent` with the `message`, the `agent` name and, if the request is about one card, its `cardId`. Pass a new `requestId` so a network retry does not start a duplicate paid turn. To continue an earlier conversation, pass its `conversationId` instead of starting a new one.
-3. If the reply is not ready, `ask_agent` returns a `replyHandle`. Call `get_agent_reply` with it, respecting the returned poll interval, until the status is completed, failed, cancelled or incomplete.
+3. If the status is `working`, keep the `replyHandle`, share the conversation link when available and stop. The AMP view can refresh itself. When the user asks for an update, respect `pollIntervalMs` and call `get_agent_reply` once with that handle. Apply the same rule after recovery. Never loop or resend the request.
 4. Relay the agent's reply faithfully and say which agent answered. If the reply includes created or referenced cards, report each card's number and title and where to find it in AMP. If the agent asks a clarifying question (such as target persona or deadline), relay it to the user and continue the same `conversationId` with their answer. If the reply says the agent is waiting for the user's decision in AMP, tell the user where to find the card in AMP; do not answer the decision on their behalf.
 
 Recovery and control:

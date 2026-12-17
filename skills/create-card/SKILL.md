@@ -1,9 +1,11 @@
 ---
 name: create-card
-description: Brief new marketing work into AMP by creating a governed card, such as a blog, LinkedIn post, email, landing page, campaign asset or SEO and competitor research. Use whenever the user asks AMP to write, draft or produce a deliverable, not just answer a question.
+description: Brief new marketing work into AMP by creating a governed card, such as a blog, LinkedIn post, email, landing page, campaign asset or SEO and competitor research. For website xEO reports use xeo-site-report unless the user requests a board card.
 ---
 
 # Create an AMP card
+
+If the user wants to run a skill without explicitly asking for a card, use `run-amp-skill` first. A website xEO report runs directly through `xeo-site-report`. Create a card for it only on an explicit request.
 
 1. If the user is unsure what AMP can produce, call `list_skill_guides` (optionally with a `boardSlug`) and, for the chosen skill, `get_skill_guide` to see what it produces, which Brain documents ground it, the expected outputs, the quality checklist and which board and card type run it.
 2. Immediately before creating, call `get_card_create_options` (optionally with a `boardSlug`). It returns every visible live board in the workspace, stages, card types, required fields, parent rules, writable custom fields and `catalogueRevision`.
