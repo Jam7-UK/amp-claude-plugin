@@ -5,7 +5,7 @@ description: Ask a named AMP agent a question, brainstorm ideas or get feedback 
 
 # Ask AMP agents
 
-For a website xEO report, follow `xeo-site-report` directly. Only involve an AMP agent if the user explicitly asks for that agent’s input.
+For a skill or workflow request, use `run-amp-skill` before considering an agent handoff. For a website xEO report, follow `xeo-site-report` directly. Only involve an AMP agent if the user explicitly asks for that agent’s input.
 
 1. Call `list_agents` to see which AMP agents the user can talk to and what each does. Pick the agent that matches the request, or ask the user if several fit.
 2. Call `ask_agent` with the `message`, the `agent` name and, if the request is about one card, its `cardId`. Pass a new `requestId` so a network retry does not start a duplicate paid turn. To continue an earlier conversation, pass its `conversationId` instead of starting a new one.

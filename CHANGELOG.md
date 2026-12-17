@@ -2,6 +2,16 @@
 
 All notable changes to this plugin are listed here, newest first. Versions follow semantic versioning.
 
+## [1.0.24] - 2026-12-17
+
+### Added
+
+- Find current AMP skills by name or goal. Claude can run complete portable guides with your connected tools. Board work keeps its normal review and approvals.
+
+### Changed
+
+- You can request a fresh site measurement or a separate board card for a report.
+
 ## [1.0.23] - 2026-12-17
 
 ### Changed
